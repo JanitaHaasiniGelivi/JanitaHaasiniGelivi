@@ -4,19 +4,19 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<a href="https://github.com/janitahaasinigelivi">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=Hi!+I'm+Janita Haasini Gelivi+%F0%9F%91%8B" alt="Animated introduction">
-</a>
-
+<p>EFFECTIVE LEARNER</p>
 <p><a href="https://github.com/janitahaasinigelivi">GitHub</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
+ 
 <img src="https://avatars.githubusercontent.com/u/106376057?v=4" width="180" alt="janitahaasinigelivi GitHub avatar" />
 </td>
 </tr>
 </table>
 </div>
-
+ <a href="https://github.com/janitahaasinigelivi">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=Hi!+I'm+Janita Haasini Gelivi+%F0%9F%91%8B" alt="Animated introduction">
+</a>
 <h2>What teams can evaluate quickly</h2>
 
 <table width="100%">
