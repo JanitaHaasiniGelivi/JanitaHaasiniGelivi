@@ -3,7 +3,7 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub> Janita Haasini Gelivi/sub></p>
+<p><sub> Janita Haasini Gelivi<sub></p>
 <h1>Janita Haasini Gelivi</h1>
 <p>Building useful software and sharing the work in public.</p>
 <p><strong>● Building and sharing work in public</strong></p>
@@ -87,4 +87,4 @@
 </tr>
 </table>
 
-<p align="center"><sub>janitahaasinigelivi · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=janitahaasinigelivi">GitSkins</a></sub></p>
+<p align="center"><sub>janitahaasinigelivi</a></sub></p>
