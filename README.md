@@ -21,7 +21,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · TypeScript · Python</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>· Frontend  · Full-stack engineer · Python</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>14 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>89 contributions · 27 active days</p></td>
 </tr>
@@ -66,13 +66,7 @@
 </tr>
 </table>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/JanitaHaasiniGelivi/Seasonal-Agriculture-Performance-Data-Visualization">Seasonal-Agriculture-Performance-Data-Visualization</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/JanitaHaasiniGelivi/LeetcodeQuestions">LeetcodeQuestions</a></h3><p>A selected public project.</p><p><sub>Java · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/JanitaHaasiniGelivi/Data-Structures">Data-Structures</a></h3><p>A selected public project.</p><p><sub>Java · ⭐ 0</sub></p></td>
-</tr>
-</table>
+
 
 <h2>Technical toolkit</h2>
 
@@ -85,8 +79,6 @@
 
 <table width="100%">
 <tr>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>44% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>23% of public code</sub></td>
 <td width="20%" align="center"><strong>Python</strong><br /><sub>13% of public code</sub></td>
 <td width="20%" align="center"><strong>JavaScript</strong><br /><sub>9% of public code</sub></td>
 <td width="20%" align="center"><strong>Java</strong><br /><sub>4% of public code</sub></td>
