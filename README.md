@@ -1,11 +1,11 @@
 <div align="center">
  
 <img src="https://avatars.githubusercontent.com/u/106376057?v=4" width="180" alt="janitahaasinigelivi GitHub avatar" />
-
-</div>
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Hi!+I'm+Janita Haasini Gelivi+%F0%9F%91%8B" alt="Android & Mobile App Developer, KDE Plasma Desktop Themer, Terminal & Shell Enthusiast, Git & Open Source Builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Hi!+I'm+janitahaasinigelivi+%F0%9F%91%8B" alt="Android & Mobile App Developer, KDE Plasma Desktop Themer, Terminal & Shell Enthusiast, Git & Open Source Builder" />
 </p>
+</div>
+
 <h2>What teams can evaluate quickly</h2>
 
 <p><sub>Building useful software and sharing the work in public.</sub></p>
