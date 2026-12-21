@@ -1,31 +1,12 @@
 <div align="center">
-
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p>EFFECTIVE LEARNER</p>
-<p><a href="https://github.com/janitahaasinigelivi">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
  
 <img src="https://avatars.githubusercontent.com/u/106376057?v=4" width="180" alt="janitahaasinigelivi GitHub avatar" />
-</td>
-</tr>
-</table>
+
 </div>
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Hi!+I'm+janitahaasinigelivi+%F0%9F%91%8B" alt="Android & Mobile App Developer, KDE Plasma Desktop Themer, Terminal & Shell Enthusiast, Git & Open Source Builder" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Hi!+I'm+Janita Haasini Gelivi+%F0%9F%91%8B" alt="Android & Mobile App Developer, KDE Plasma Desktop Themer, Terminal & Shell Enthusiast, Git & Open Source Builder" />
 </p>
 <h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>· Frontend  · Full-stack engineer · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>14 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>89 contributions · 27 active days</p></td>
-</tr>
-</table>
 
 <p><sub>Building useful software and sharing the work in public.</sub></p>
 
