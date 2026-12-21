@@ -3,9 +3,8 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · janitahaasinigelivi</sub></p>
-<h1>janitahaasinigelivi</h1>
-<h2>Frontend or full-stack engineer</h2>
+<p><sub> Janita Haasini Gelivi/sub></p>
+<h1>Janita Haasini Gelivi</h1>
 <p>Building useful software and sharing the work in public.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
