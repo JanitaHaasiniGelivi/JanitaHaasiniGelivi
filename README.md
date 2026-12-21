@@ -47,24 +47,8 @@
 </picture></a>
 </p>
 
-<h2>Selected work</h2>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=janitahaasinigelivi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106376057%3Fv%3D4&repos=janitahaasinigelivi%2FMachine360%2Cjanitahaasinigelivi%2FSeasonal-Agriculture-Performance-Data-Visualization%2Cjanitahaasinigelivi%2FLeetcodeQuestions%2Cjanitahaasinigelivi%2FData-Structures&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=janitahaasinigelivi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106376057%3Fv%3D4&repos=janitahaasinigelivi%2FMachine360%2Cjanitahaasinigelivi%2FSeasonal-Agriculture-Performance-Data-Visualization%2Cjanitahaasinigelivi%2FLeetcodeQuestions%2Cjanitahaasinigelivi%2FData-Structures&v=recruiter-projects-1&mode=dark" width="100%" alt="janitahaasinigelivi selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/JanitaHaasiniGelivi/Machine360">Machine360</a></h3>
-<p>A selected public project.</p>
-<p><sub>TypeScript · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/JanitaHaasiniGelivi/Machine360">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+
 
 
 
