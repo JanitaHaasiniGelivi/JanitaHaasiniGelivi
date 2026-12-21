@@ -5,7 +5,6 @@
 <td width="64%" valign="middle">
 <p><sub> Janita Haasini Gelivi<sub></p>
 <h1>Janita Haasini Gelivi</h1>
-<p>Building useful software and sharing the work in public.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
 <p><a href="https://github.com/janitahaasinigelivi">GitHub</a></p>
