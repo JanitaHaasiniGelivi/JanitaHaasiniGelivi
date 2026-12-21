@@ -1,14 +1,12 @@
 <div align="center">
-<a href="https://github.com/janitahaasinigelivi">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=Hi!+I'm+janitahaasinigelivi+%F0%9F%91%8B" alt="Animated introduction">
-</a>
+
 
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub> Janita Haasini Gelivi<sub></p>
-<h1>Janita Haasini Gelivi</h1>
-<p><strong>● Building and sharing work in public</strong></p>
+<a href="https://github.com/janitahaasinigelivi">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=Hi!+I'm+Janita Haasini Gelivi+%F0%9F%91%8B" alt="Animated introduction">
+</a>
 
 <p><a href="https://github.com/janitahaasinigelivi">GitHub</a></p>
 </td>
