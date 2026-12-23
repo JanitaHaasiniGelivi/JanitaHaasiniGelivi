@@ -12,6 +12,16 @@
 
 <h2>Profile at a glance</h2>
 
+<p align="center">
+  <a href="https://janitahaasiniportfolio.netlify.app">
+    <img src="https://img.shields.io/badge/Explore_My_Portfolio-B026FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore My Portfolio" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Discover my projects, technical journey, skills, and the ideas I'm bringing to life.</sub>
+</p>
+
 
 <p align="center">
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=janitahaasinigelivi"><picture>
